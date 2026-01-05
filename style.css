@@ -1,0 +1,32 @@
+ body {
+            display: flex  ;
+            flex-direction: column  ;
+            justify-content: center;
+            align-items: center;
+            
+        }
+        .main {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            background: #e9e1d8;
+            width: 50%;
+        }
+        .f {
+             max-width: 60%;
+            padding: 12px 16px;
+            margin: 10px 0;
+            border-radius: 10px;
+            border-top-left-radius: 0px;
+            font-size: 16px;
+        }
+        .left {
+            align-self: flex-start;
+            background: #ffffff;
+        }
+        .right {
+            align-self: flex-end;
+            background: #66cc47;
+        }
